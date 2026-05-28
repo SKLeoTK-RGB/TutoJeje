@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuto jeje - Guías Disponibles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main class="contenido-principal">
+        
+        <div class="participar-seccion">
+            <p>¿Tienes un tutorial útil? ¡Anímate a compartirlo con la comunidad!</p>
+            <div class="botones-participar">
+                <button class="btn-azul">EDITAR</button>
+                <button class="btn-azul">PUBLICAR</button>
+            </div>
+        </div>
+
+        <div class="contenedor-columnas-guias">
+            
+            <div class="columna-guia-pasos">
+                <div class="cabecera-azul">Guías más recientes agregadas</div>
+                <ul class="lista-pasos">
+                    <li>
+                        <span>1. [Reparaciones] Cómo arreglar una llave que gotea</span> 
+                        <span class="linea-larga"></span> 
+                        <a href="guias/reparaciones/guia1.html" style="text-decoration: none; color: inherit; font-weight: bold;">Ver</a>
+                    </li>
+                    <li>
+                        <span>2. [Juegos] Trucos para empezar en tu primer mundo</span> 
+                        <span class="linea-larga"></span> 
+                        <a href="guias/juegos/guia1.html" style="text-decoration: none; color: inherit; font-weight: bold;">Ver</a>
+                    </li>
+                    <li>
+                        <span>3. [Arte] Técnicas básicas para pintar con acuarela</span> 
+                        <span class="linea-larga"></span> 
+                        <a href="guias/arte/guia1.html" style="text-decoration: none; color: inherit; font-weight: bold;">Ver</a>
+                    </li>
+                    <li>
+                        <span>4. [Salud] Rutina de ejercicios en casa de 15 minutos</span> 
+                        <span class="linea-larga"></span> 
+                        <a href="guias/salud/guia1.html" style="text-decoration: none; color: inherit; font-weight: bold;">Ver</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="columna-contenido-relacionado">
+                <div class="cabecera-azul">Categorías Top</div>
+                <div class="item-relacionado" style="cursor: pointer;" onclick="location.href='guias/juegos/index_juegos.html'">
+                    <img src="resources/icono_categoria_juegos.png" alt="Juegos" class="img-relacionada">
+                    <span>Juegos</span>
+                </div>
+                <div class="item-relacionado" style="cursor: pointer;" onclick="location.href='guias/hogar/index_hogar.html'">
+                    <img src="resources/icono_categoria_hogar.png" alt="Hogar" class="img-relacionada">
+                    <span>Hogar y Bricolaje</span>
+                </div>
+                <div class="item-relacionado" style="cursor: pointer;" onclick="location.href='guias/arte/index_arte.html'">
+                    <img src="resources/icono_categoria_arte.png" alt="Arte" class="img-relacionada">
+                    <span>Arte y Manualidades</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="test-botones-seccion">
+            <div class="cabecera-azul">Guías Destacadas de la Semana</div>
+            <div class="grilla-tarjetas">
+                <div class="tarjeta azul" style="cursor: pointer;" onclick="location.href='guias/juegos/guia1.html'">
+                    <span class="numero-tarjeta">1</span>
+                    <img src="resources/guia1_juegos.jpg" alt="Guia de juegos">
+                </div>
+                <div class="tarjeta blanca" style="cursor: pointer;" onclick="location.href='guias/arte/guia1.html'">
+                    <span class="numero-tarjeta">2</span>
+                    <img src="resources/guia1_arte.jpg" alt="Guia de arte">
+                </div>
+                <div class="tarjeta blanca" style="cursor: pointer;" onclick="location.href='guias/hogar/guia1.html'">
+                    <span class="numero-tarjeta">3</span>
+                    <img src="resources/guia1_hogar.jpg" alt="Guia de hogar">
+                </div>
+                <div class="tarjeta azul" style="cursor: pointer;" onclick="location.href='guias/salud/guia1.html'">
+                    <span class="numero-tarjeta">4</span>
+                    <img src="resources/guia1_salud.jpg" alt="Guia de salud">
+                </div>
+            </div>
+        </div>
+
+        <div class="contenedor-columnas-inferior">
+            <div class="columna-enlaces">
+                <div class="cabecera-azul">Explorar más secciones</div>
+                <div class="contenido-caja" style="display: flex; flex-direction: column; gap: 15px;">
+                    <a href="seguir_viendo.html" class="btn-azul" style="text-align: center; text-decoration: none; color: black; display: block;">Seguir viendo</a>
+                    <a href="ranking_de_tutoriales.html" class="btn-azul" style="text-align: center; text-decoration: none; color: black; display: block;">Ranking de tutoriales</a>
+                    <a href="guias_recomendadas.html" class="btn-azul" style="text-align: center; text-decoration: none; color: black; display: block;">Guías recomendadas</a>
+                </div>
+            </div>
+            <div class="columna-texto">
+                <div class="cabecera-azul">Nota de los moderadores</div>
+                <div class="contenido-caja">
+                    <p>Recuerda que todas las guías son creadas por la comunidad. Si encuentras un error o quieres mejorar un artículo existente, ¡siempre puedes usar el botón de editar en la parte superior!</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="inyeccion_header_footer.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
